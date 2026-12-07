@@ -1,3 +1,7 @@
+# name = sonu kumar
+# email = sonu.kumar3@rungta.org
+#section = B2
+# erp-id = RU-26-02608
 # PS No. 18 - Bus/Train Ticket Booking System
 
 FARE = 500
